@@ -1,0 +1,21 @@
+{
+  "name": "Mayhew Aviation",
+  "color": "#E9B82C",
+  "bgcolor": "#242424",
+  "aircrafts": {
+    "potez25": {
+      "name": "Potez 25",
+      "liveries": [
+        {
+          "name": "Golden Expedition",
+          "texture": [
+            "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/potez25/shaders/normals.webp",
+            "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/potez25/shaders/specular.webp",
+            "https://raw.githubusercontent.com/domthom1016-hue/mayhew-aviation/main/Potez_Yellow_Left.png",
+            "https://raw.githubusercontent.com/domthom1016-hue/mayhew-aviation/main/Potez_Yellow_Right.png"
+          ]
+        }
+      ]
+    }
+  }
+}
